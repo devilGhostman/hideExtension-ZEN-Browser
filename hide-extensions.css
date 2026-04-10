@@ -1,0 +1,6 @@
+/* Hide extension icons in toolbar */
+#unified-extensions-button,
+#unified-extensions-area,
+toolbarbutton.webextension-browser-action {
+    display: none !important;
+}
